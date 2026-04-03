@@ -1,19 +1,23 @@
-# 🏦 Bank Ananta Toer - Simple Banking System (CLI)
+# 🏦 Bank Ananta Toer - CLI Banking System (OOP)
 
-A robust Command Line Interface (CLI) banking application built with Python. This project focuses on implementing **Object-Oriented Programming (OOP)**, **Data Persistence**, and **Input Validation** to simulate a real-world banking experience.
+A robust Command Line Interface (CLI) banking application built with **Python**. This project implements core software engineering principles to simulate a real-world banking experience, focusing on data security and persistence.
 
 ## ✨ Key Features
-- **Account Management**: Create and manage multiple user accounts.
-- **Persistent Storage**: Data is saved to `.txt` files, ensuring information remains intact even after the program closes.
-- **Transaction History**: Automatically generates individual ledger files (`riwayat_*.txt`) for each user to track their financial history.
-- **IDR Formatting**: Professional currency display with Indonesian Rupiah (IDR) formatting (e.g., `Rp 1.000.000`).
-- **Security Validation**: Prevents negative inputs and ensures sufficient balance before any withdrawal.
+- **💳 Unique Account Number**: Automatically generates a random 10-digit account number for every new user.
+- **🔐 PIN Security**: Sensitive actions (Check Balance, Withdraw, Transfer) are protected by a strict 6-digit PIN verification.
+- **💸 Inter-Account Transfer**: Seamlessly transfer funds between users by searching for their unique account number.
+- **📜 Automated Ledger**: Real-time transaction logging to individual `.txt` files for both sender and receiver.
+- **💾 Data Persistence**: Saves all account data (Name, Balance, PIN, Account Number) into a master database file (`data_bank.txt`) upon exit.
+- **🇮🇩 IDR Formatting**: Professional currency display with Indonesian Rupiah (IDR) formatting (e.g., `Rp 1.000.000`).
 
 ## 🛠️ Technical Implementation
-- **OOP Concepts**: Utilizing classes and objects to represent bank accounts.
-- **File Handling**: Using `try-except` blocks and different file modes (`r`, `w`, `a`) for efficient data management.
-- **Data Restoration**: Automatic "Re-instantiation" of objects from saved text data upon startup.
+- **Object-Oriented Programming (OOP)**: Utilizing classes and objects to represent bank accounts and manage their states.
+- **Object-to-Object Interaction**: Implementing complex logic where one account object interacts with another during the transfer process.
+- **File Handling**: Using Python's file modes (`r`, `w`, `a`) to ensure data is restored (re-instantiated) every time the program starts.
+- **Error Handling**: Using `try-except` blocks and input validation to prevent crashes from non-numeric inputs or insufficient balances.
 
 ## 🚀 How to Run
 1. Make sure you have **Python 3.x** installed.
-2. Clone this repository.
+2. Clone this repository:
+   ```bash
+   git clone [https://github.com/Arrdhikaa/A-Python-based-CLI-Banking-System-featuring-OOP-Data-Persistence-and-IDR-currency-formatting.git](https://github.com/Arrdhikaa/A-Python-based-CLI-Banking-System-featuring-OOP-Data-Persistence-and-IDR-currency-formatting.git)
